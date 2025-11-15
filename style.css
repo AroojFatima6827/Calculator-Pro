@@ -115,37 +115,36 @@ input[type="button"]:hover {
 
 @media (max-width: 600px) {
     .main-container {
-        max-width: 90vw; /* Increase container width for small screens */
-        margin-top: 2rem; /* Adjust top margin for better spacing */
-        padding: 10px; /* Add padding for better spacing */
+        max-width: 90vw; 
+        margin-top: 2rem; 
+        padding: 10px; 
     }
 
     .display {
-        font-size: 1.5rem; /* Smaller font size for input */
-        padding: 8px; /* Adjust padding */
+        font-size: 1.5rem; 
+        padding: 8px; 
     }
 
-    /* Adjust button sizes for small screens */
     .button1 input,
     .button2 input,
     .button3 input,
     .button4 input,
     .button5 input {
-        height: 3.5rem; /* Smaller buttons */
+        height: 3.5rem;
         width: 3.5rem;
-        font-size: 16px; /* Smaller font size */
+        font-size: 16px; 
     }
 }
 
-/* For larger mobile screens (tablets and small desktops) */
+
 @media (min-width: 601px) and (max-width: 1024px) {
     .main-container {
-        max-width: 70vw; /* Slightly bigger container for tablets */
+        max-width: 70vw; 
         margin-top: 3rem;
     }
 
     .display {
-        font-size: 1.8rem; /* Adjust font size */
+        font-size: 1.8rem; 
         padding: 10px;
     }
 
@@ -154,7 +153,7 @@ input[type="button"]:hover {
     .button3 input,
     .button4 input,
     .button5 input {
-        height: 3.8rem; /* Medium button size */
+        height: 3.8rem; 
         width: 3.8rem;
         font-size: 17px;
     }
